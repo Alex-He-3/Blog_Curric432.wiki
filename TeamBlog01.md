@@ -15,7 +15,7 @@ At very first moment, we think it would be helpful of coming up ideas on our own
 )
 
 ## Method two: List Creation
-We have a meeting on Discord. This is a follow up from Method one. We gather together online and discuss all of our ideas. Basically, we come to agree that we would use List Creation method for our proposal. Each of us comes up with multiple ideas and select one to put on the proposal. Thus, we have four different ideas on the project.
+We have a meeting on Discord. This is a follow up from Method one. We gather together online and discuss all of our ideas. Basically, we come to agree that we would use List Creation method for our proposal. Each of us comes up with multiple ideas and list them down. At the end, each of us select one from list to put on the proposal. Thus, we have four different ideas on the project.
 
 # **Backup Plan**
 We already come up with four ideas from each teammate. If one idea does not work and we find out there is more interesting ones, we could always look up other three ideas to work on. As for right, we do not have a preferred idea over another and still decide on which one we will develop.
