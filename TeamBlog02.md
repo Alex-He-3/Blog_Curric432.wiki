@@ -8,7 +8,7 @@
 -Adjust mechanics if needed
 
 # **Progress**
-We decided on Pizza Ninja as our game, which will be a turn-based puzzle game on grid-like levels, the goal of which is to navigate levels filled with guards to collect pizzas and get to the exit. 
+We met in person at Game Lab and decided on Pizza Ninja as our game, which will be a turn-based puzzle game on grid-like levels, the goal of which is to navigate levels filled with guards to collect pizzas and get to the exit. 
 
 ## Player and Guards
 Our paper prototype consists of three example level layouts with three different types of guards. Each guard has its own patrol path and vision range, and each level has pizzas in different locations that incentivize them to move further around each level. Two guards have a simple patrol path behavior where they walk along a predetermined path one tile per turn. One type has a vision range covering the two tiles directly in front of them, while the other had a range that covered the eight tiles adjacent to the guard. The third guard type, which we dubbed the “lighthouse” guard, is stationary, but has a large vision range stretching to the 3 by 4 grid of tiles in front of them. This guard rotates to each of the cardinal directions either clockwise or counter-clockwise, pausing on each cardinal for two turns before rotating to the next one.
