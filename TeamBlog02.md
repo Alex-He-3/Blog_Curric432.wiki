@@ -16,7 +16,7 @@ Our paper prototype consists of three example level layouts with three different
 ## Level Design
 The three levels we made include a tutorial level that is meant to teach the player about a specific type of guard, a simple level that has two basic guards of the same type, and a level that combines two different types of guards. We placed pizzas in parts of the level that were off of the path leading straight from the entrance to the exit to pull the player into the rest of the level. Player needs to find an optimal route to escape.
 ![20230926_141158](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/90294f25-ea51-45eb-81c5-fc9bf925f638)
-We also come up with a brief design on how level selection interface would be like:
+We also came up with a brief design on how level selection interface would be like:
 ![20230926_133609](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/033745d9-c9df-4565-bde7-8b983e3cbb20)
 
 
