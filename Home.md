@@ -1,1 +1,1 @@
-Welcome to the Blog_Curric432 wiki!
+Welcome to the Blog_Curric432!
