@@ -26,7 +26,7 @@ During our Tuesday meeting at the Game Lab, we engaged in a lively and insightfu
 
 Here are four new levels designed based on power-ups and feedbacks:
 ![20231003_141812](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/559f1189-89e5-488d-860b-f71571bb97ba)
-> This level is a tutorial level for mushroom(allow player to jump over two tiles) power-up.
+> This level is a tutorial level for mushroom(Allow player to jump over two tiles) power-up.
 
 
 ![20231003_150141](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/7779a793-fe79-4902-b924-b044a8855085)
