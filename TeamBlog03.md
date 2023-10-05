@@ -4,7 +4,7 @@
 - Design more levels regarding of new power-ups.
 
 # **GDD**
-We have developed a Game Design Document for "Piazza Ninja." This document provides an in-depth introduction to the game's mechanics and flow. Furthermore, it offers detailed descriptions of each guard we have designed for the game. In light of our recent additions, the functionalities and uses of new power-ups have also been incorporated into this documentation.
+We have developed a Game Design Document for "Pizza Ninja." This document provides an in-depth introduction to the game's mechanics and flow. Furthermore, it offers detailed descriptions of each guard we have designed for the game. In light of our recent additions, the functionalities and uses of new power-ups have also been incorporated into this documentation.
 
 > Here is the link: [GDD](https://docs.google.com/document/d/1ggtjAhpDGgJ8I5A2XP8ims_bpEY8ToDbpmGKpmiRczs/edit?usp=sharing)
 
