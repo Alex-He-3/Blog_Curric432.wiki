@@ -26,16 +26,16 @@ During our Tuesday meeting at the Game Lab, we engaged in a lively and insightfu
 
 Here are four new levels designed based on power-ups and feedbacks:
 ![20231003_141812](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/559f1189-89e5-488d-860b-f71571bb97ba)
-> This level is a tutorial level for mushroom power-up.
+> This level is a tutorial level for mushroom(allow player to jump over two tiles) power-up.
 
 
 ![20231003_150141](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/7779a793-fe79-4902-b924-b044a8855085)
-> This level is a tutorial level for pepperoni power-up.
+> This level is a tutorial level for pepperoni(Grant player the invisibility) power-up.
 
 
 ![20231003_151629](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/18ed3abc-3b16-44db-a916-4ef019b556bf)
 ![20231003_152545](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/721240d0-1e2e-46da-8650-948fbf715122)
-> These two are a level design where player needs to get pepperoni first to escape.
+> These two are a level design where player needs to get pepperoni(Grant player the invisibility) first to escape.
 
 
 
