@@ -2,6 +2,7 @@
 - Turn paper prototype into a digital prototype
 - Make digital assets for digital prototype
 - Keep modifying project based on feedbacks
+- Add Assets pictures and description in [GDD](https://docs.google.com/document/d/1ggtjAhpDGgJ8I5A2XP8ims_bpEY8ToDbpmGKpmiRczs/edit?usp=sharing)
 
 # **Feedback and Solutions**
 - Placing walls in levels to block the guards
