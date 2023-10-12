@@ -17,7 +17,7 @@
 > We will work on additional level designs to increase diversity.
 
 # **Progress**
-This week, we are transitioning from paper prototypes to a digital platform. We have developed a simple a [digital prototype](https://duyp.itch.io/pizza-ninja-v100) that introduces fundamental elements such as the basic grid system, movement mechanics, and detection mechanisms. This shift from paper to digital is a big deal for us because it helps us see our ideas in action and make them easier to understand and play.
+This week, we are transitioning from paper prototypes to a digital platform. We have developed a simple a [digital prototype](https://duyp.itch.io/pizza-ninja-v100) that introduces fundamental elements such as the basic grid system, movement mechanics, and detection mechanisms. This shift from paper to digital is a big deal for us because it helps us see our ideas in action and make them easier to understand and play. **(Make sure to use web browsers that support WebGL to open the digital prototype.)**
 
 ### Here are some 64 x 64 pixel art assets:
 
