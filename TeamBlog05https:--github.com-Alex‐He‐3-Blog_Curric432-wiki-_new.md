@@ -34,11 +34,11 @@ A newer version of the Ninja asset
 
 <img width="951" alt="Screenshot 2023-10-18 at 23 00 39" src="https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/fbc8281d-9588-4427-8a4c-2070440b510f">
 
-New level featuring circular movement for regular guards
+New level featuring circular movement for standard guards
 
 <img width="950" alt="Screenshot 2023-10-18 at 23 24 32" src="https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/73d34d28-0cb1-46be-a5de-938f000470cc">
 
-The screenshot of the new level proves that it is playable
+Playability of new level
 
 
 
