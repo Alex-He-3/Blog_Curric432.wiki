@@ -19,7 +19,7 @@ We haven't received much feedback from last week's play testing session. This is
 # **Progress**
 This week, we keep working on our digital prototype. Building on our last version, which focused on basic movement and map layout, we've made significant changes. We removed the testing level and added three regular levels to enhance the user experience. Additionally, we've implemented core mechanics, like the detection system, addressing initial feedback. 
 
-### Here are some 64x64 pixel art assets and a showcase of a new level:
+### Here are 64x64 pixel art assets and a showcase of a new level:
 ![guard](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/80a28e12-a15e-41c9-b03f-92e06d7b3d3b)
 
 New design guards
