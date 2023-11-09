@@ -8,7 +8,7 @@
 # **Progress**
 We have been slowing down progress since midterms, we are now working hard on the game version for this week's play test. In terms of art, we have designed a new top-down view for basic guards and the Ninja. Additionally, we have introduced a new exit asset for use in this version. Regarding level design, we have three brand-new levels that have been designed and will be implemented in later versions. We have replaced the old Ninja, basic guards, and exit assets with new ones to ensure everything is organized and well-structured. We have also added two tutorial levels to help players understand the game better from the beginning. Furthermore, we have created a workflow chart to track our progress.
 
-### New version of the game with new assets replacement:
+### New version of the game with updated asset replacements:
 <img width="957" alt="Screenshot 2023-11-09 at 02 59 51" src="https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/734513a5-ac02-4861-96e7-abc6209618a0">
 
 - A basic tutorial level for basic game mechanics (get the pizza and exit through the door)
@@ -47,7 +47,7 @@ The remaining levels use new art assets:
 
 ![exit_door](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/4a21077f-8895-4c49-84a3-5f523ef61177)
 
-- door exit
+- door (open and close)
 
 
 
