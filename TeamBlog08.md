@@ -2,8 +2,9 @@
 - Create and modify art assets
 - Update assets in digital prototype
 - New level designs
-- New version of the game with tutorial levels, [V1.04](https://duyp.itch.io/pizza-ninja-v104)
 - Update level designs and arts in [GDD](https://docs.google.com/document/d/1ggtjAhpDGgJ8I5A2XP8ims_bpEY8ToDbpmGKpmiRczs/edit?usp=sharing)
+- New version of the game with tutorial levels, [V1.04](https://duyp.itch.io/pizza-ninja-v104) (Press K and L to swap between levels)
+
 
 # **Progress**
 We have been slowing down progress since midterms, we are now working hard on the game version for this week's play test. In terms of art, we have designed a new top-down view for basic guards and the Ninja. Additionally, we have introduced a new exit asset for use in this version. Regarding level design, we have three brand-new levels that have been designed and will be implemented in later versions. We have replaced the old Ninja, basic guards, and exit assets with new ones to ensure everything is organized and well-structured. We have also added two tutorial levels to help players understand the game better from the beginning. Furthermore, we have created a workflow chart to track our progress.
