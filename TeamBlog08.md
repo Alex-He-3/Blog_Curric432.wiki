@@ -47,7 +47,7 @@ The remaining levels use new art assets:
 
 ![exit_door](https://github.com/Alex-He-3/Blog_Curric432/assets/82226700/4a21077f-8895-4c49-84a3-5f523ef61177)
 
-- door (open and close)
+- Door (open and close)
 
 
 
