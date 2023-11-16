@@ -1,7 +1,8 @@
 # **Update**
 - Create new art assets
 - Update assets in digital prototype
-- [Pizza Ninja Ver. 1.06](https://duyp.itch.io/pizza-ninja) released.
+- [Pizza Ninja Ver. 1.06](https://duyp.itch.io/pizza-ninja) released
+- Update [GDD](https://docs.google.com/document/d/1ggtjAhpDGgJ8I5A2XP8ims_bpEY8ToDbpmGKpmiRczs/edit?usp=sharing)
 
 # **Feedback**
 We have received a lot of good feedbacks from last week MVP test play session.
